@@ -13,7 +13,7 @@
 [![Weights License](https://img.shields.io/badge/Research%20Weights-CC--BY--NC--SA--4.0-orange.svg)](WEIGHTS_LICENSE.md)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776ab.svg)](pyproject.toml)
 
-**[Install Chrome Extension](https://chromewebstore.google.com/detail/harmochrono-studio/dilhgkbapjljgpadfolobihahlikcnih)** · **[Try Studio in your browser](https://huggingface.co/spaces/VoVanPhuc/HarmoChrono-WebGPU)** · [Python quick start](#python-quick-start) · [Core ML for Apple devices](integrations/coreml/README.md) · [Benchmarks](docs/BENCHMARKS.md)
+**[Install Chrome Extension](https://chromewebstore.google.com/detail/harmochrono-studio/dilhgkbapjljgpadfolobihahlikcnih)** · **[Desktop App — Windows & Linux (Tauri + Rust)](desktop/README.md)** · **[Try Studio in your browser](https://huggingface.co/spaces/VoVanPhuc/HarmoChrono-WebGPU)** · [Python quick start](#python-quick-start) · [Core ML for Apple devices](integrations/coreml/README.md) · [Benchmarks](docs/BENCHMARKS.md)
 
 [![Play the 1:08 HarmoChrono Studio demo with Voice Clean, Voice Lock and Music Splitter.](media-kit/preview.png)](https://cdn.jsdelivr.net/gh/vovanphuc/HarmoChrono@2207c399edbf818e5782fa1e91decdc3b2c8cbbb/media-kit/demo.mp4)
 

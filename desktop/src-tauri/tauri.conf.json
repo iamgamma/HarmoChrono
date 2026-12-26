@@ -1,0 +1,70 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "HarmoChrono Studio",
+  "version": "1.2.1",
+  "identifier": "com.harmochrono.studio",
+  "build": {
+    "frontendDist": "../ui"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "main",
+        "title": "HarmoChrono Studio",
+        "width": 480,
+        "height": 880,
+        "minWidth": 380,
+        "minHeight": 640,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: blob:; media-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; script-src 'self'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Music",
+    "shortDescription": "Real-time on-device AI voice isolation, music separation, and speaker lock",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    },
+    "linux": {
+      "deb": {
+        "depends": [
+          "libwebkit2gtk-4.1-0",
+          "libgtk-3-0",
+          "libasound2t64 | libasound2",
+          "libpulse0"
+        ]
+      },
+      "pacman": {
+        "depends": [
+          "webkit2gtk-4.1",
+          "gtk3",
+          "alsa-lib",
+          "libpulse"
+        ],
+        "optdepends": [
+          "libappindicator-gtk3: system tray icon support",
+          "pipewire-pulse: 1-click virtual microphone routing"
+        ]
+      }
+    }
+  }
+}

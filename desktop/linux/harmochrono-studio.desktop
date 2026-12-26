@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=HarmoChrono Studio
+GenericName=AI Voice Isolator & Virtual Microphone
+Comment=On-device real-time AI voice cleaner, music splitter & speaker lock
+Exec=harmochrono-studio
+Icon=harmochrono-studio
+Terminal=false
+Type=Application
+Categories=AudioVideo;Audio;Music;
+Keywords=audio;microphone;noise;cancelling;denoiser;karaoke;vocals;virtual-mic;
+StartupWMClass=harmochrono-studio

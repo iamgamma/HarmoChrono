@@ -24,3 +24,9 @@ chrome_extension/.bench_models/
 chrome_extension/node_modules/
 chrome_extension/vendor/ort/
 chrome_extension/dist/
+
+# Desktop Tauri v2 / Rust build artifacts
+desktop/target/
+desktop/node_modules/
+desktop/dist/
+desktop/src-tauri/.runtime-dlls/

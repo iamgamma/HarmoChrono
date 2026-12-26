@@ -1,0 +1,29 @@
+[package]
+name = "harmochrono-studio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "HarmoChrono Studio Desktop (Tauri v2 + Native Rust Audio & ONNX Engine)"
+
+[lib]
+name = "harmochrono_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[features]
+default = []
+directml = ["hc-engine/directml"]
+cuda = ["hc-engine/cuda"]
+load-dynamic = ["hc-engine/load-dynamic"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+hc-engine = { path = "../crates/hc-engine" }
+parking_lot = "0.12"
+rfd = "0.15"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2", features = ["tray-icon"] }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time", "macros"] }

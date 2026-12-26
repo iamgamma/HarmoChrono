@@ -1,0 +1,18 @@
+{
+  "name": "harmochrono-studio-desktop",
+  "version": "1.2.1",
+  "private": true,
+  "description": "HarmoChrono Studio Desktop for Windows & Linux (Tauri v2 + Native Rust ONNX Engine)",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "build:win": "tauri build --features directml",
+    "build:linux": "tauri build --bundles deb,rpm,appimage",
+    "build:arch": "tauri build --bundles pacman",
+    "check:ui": "node scripts/check_ui.mjs"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.5.0"
+  }
+}
